@@ -1,0 +1,2 @@
+# proj_f8a-connectlite---lightweight-social-media-app
+A fast, data-efficient social media application designed for users on low-bandwidth networks. The app enables users to post status updates, discover and join interest-based communities, and engage in real-time chat with friends. Built with performance and minimal data usage as core priorities to ensure accessibility across all network conditions.
